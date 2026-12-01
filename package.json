@@ -1,6 +1,6 @@
 {
   "name": "csv-stream-parser",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Node.js transform stream that turns CSV text into arrays of field strings.",
   "type": "module",
   "main": "src/index.js",
